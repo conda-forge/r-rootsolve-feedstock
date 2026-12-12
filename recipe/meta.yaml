@@ -3,7 +3,7 @@
 
 package:
   name: r-rootsolve
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: rootSolve_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: e16a317ea494192e0a5668a18f7eb99675f8edf3b3095861d213bc2590ad385d
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
